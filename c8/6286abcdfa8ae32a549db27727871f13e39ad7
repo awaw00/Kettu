@@ -1,0 +1,30 @@
+src/agent-host/bots/manager.ts
+  s_b79d5e04215f7b::t_e3ea1f86a8705b 1397,15289,15365
+src/agent-host/bots/cross-host-handoff-lifecycle.test.ts
+  s_b79d5e04215f7b::t_6a3335ac372e88 1225-1501
+src/agent-host/bots/remote-handoffs.ts
+  s_b79d5e04215f7b::t_cd47de648b9875 1026-1027
+  s_b79d5e04215f7b::t_f0198bc38a3e62 483-484,1020-1025,1028-1095
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c86286abcdfa8ae32a549db27727871f13e39ad7",
+  "prompts": {},
+  "sessions": {
+    "s_b79d5e04215f7b": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "22f35e95-a25e-4c87-8d9a-160d54e66b43",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "awaw00 <awaw0618@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6a3335ac372e88": 13,
+    "t_cd47de648b9875": 13,
+    "t_e3ea1f86a8705b": 13,
+    "t_f0198bc38a3e62": 13
+  }
+}
