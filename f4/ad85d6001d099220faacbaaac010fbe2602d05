@@ -1,0 +1,41 @@
+src/agent-host/bots/manager.ts
+  s_b79d5e04215f7b::t_d17e016399ca03 1412,1816
+src/agent-host/bots/remote-handoffs.ts
+  s_b79d5e04215f7b::t_60526f5c59a249 1067-1069,1093-1094,1106
+  s_b79d5e04215f7b::t_6b6c190afae9af 1079,1085-1088
+  s_b79d5e04215f7b::t_25ad954e39a626 64,487-488,580-586,590-591,669,1055,1072,1095-1096,1099,1101,1107-1108,1160
+  s_b79d5e04215f7b::t_e5abdfcb043d09 588,1045,1049-1051,1053,1065-1066,1084,1089,1104-1105
+  s_b79d5e04215f7b::t_b7be24636d2516 65,587,589,1078,1081-1083,1091,1097-1098,1100,1102-1103,1109
+src/agent-host/bots/cross-host-handoff-lifecycle.test.ts
+  s_b79d5e04215f7b::t_4ad9c037b76dac 1626-1629,1665-1669,1676,1736-1739
+  s_b79d5e04215f7b::t_2796dd24824a38 1255,1257-1258,1270-1293,1300-1345,1580-1625,1630-1664,1670-1675,1677-1735,1740-1750
+  s_b79d5e04215f7b::t_e6ca417be0b250 1294-1299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f4ad85d6001d099220faacbaaac010fbe2602d05",
+  "prompts": {},
+  "sessions": {
+    "s_b79d5e04215f7b": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "22f35e95-a25e-4c87-8d9a-160d54e66b43",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "awaw00 <awaw0618@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18f699e0ba82ac": 18,
+    "t_25ad954e39a626": 18,
+    "t_2796dd24824a38": 18,
+    "t_4ad9c037b76dac": 18,
+    "t_60526f5c59a249": 18,
+    "t_6b6c190afae9af": 18,
+    "t_b7be24636d2516": 18,
+    "t_d17e016399ca03": 18,
+    "t_e5abdfcb043d09": 18,
+    "t_e6ca417be0b250": 18
+  }
+}
